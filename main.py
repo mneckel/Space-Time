@@ -31,7 +31,7 @@ oled = SH1106_I2C(WIDTH, HEIGHT, i2c, addr=oled_addr)
 uart = UART(0, baudrate=115200, tx=Pin(0), rx=Pin(1), timeout=200)
 
 # Fallback offset if no GPS fix yet or coordinate is outside CONUS/AK/HI
-FALLBACK_TZ_OFFSET_HOURS = -7
+FALLBACK_TZ_OFFSET_HOURS = 0
 DST_ACTIVE = False
 SHOW_AM_PM = False  # Set True for 12-hour clock with AM/PM
 
