@@ -16,3 +16,5 @@ Pins 1 & 6 are not used.
 | SDA |  pin 6 |
 | SCL | pin 7 |
 | VCC | pin 36 (3v3) |
+
+The BME680 module is there because I intend to add barometric pressure auto-compensated to sea-level by the GNSS elevation.
