@@ -1,10 +1,18 @@
 # Display time from a GNSS System
 
-RaspberryPi Pico Natural GPS clock on a 128x64 SH1106 OLED driven by a REYAX RYS352A GNSS module on UART0 (GP0/GP1), dynamically setting the time zone from GPS coordinates via tz_zones.py.
+RaspberryPi Pico Natural GPS clock on a 128x64 SH1106 OLED driven by a REYAX RYS352A GNSS module on UART0 (GP0/GP1), dynamically setting the time zone from GPS coordinates via tz_zones.py. This script can only auto adjust for time zones in the CONUS, AK and HI.
 
-| RYS352A |  Pico 2 |
+| RYS352A | Pico 2 |
 | -------- | -------------- |
-| Gnd  |  pin 38 (GND) |
-| TXD  |  pin 2 |
-| RXD  |  pin 1 |
-| VCC  |  Pin 36 (3v3) |
+| pin 2, Gnd  |  pin 38 (GND) |
+| pin 3, TXD  |  pin 2 |
+| pin 4, RXD  |  pin 1 |
+| pin 5, VCC  |  Pin 36 (3v3) |
+Pins 1 & 6 are not used.
+
+| SH1106 OLED | Pico 2 |
+| ------------ | ------------ |
+| GND | pin 38 (GND)
+| SDA |  pin 6 |
+| SCL | pin 7 |
+| VCC | pin 36 (3v3) |
