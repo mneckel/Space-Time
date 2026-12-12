@@ -10,11 +10,20 @@ RaspberryPi Pico 2 natural GPS clock on a 128x64 SH1106 OLED driven by a REYAX R
 | pin 5, VCC  |  Pin 36 (3v3) |
 Pins 1 & 6 are not used.
 
-| SH1106 OLED | Pico 2 |
+| 1.3" OLED | Pico 2 |
 | ------------ | ------------ |
 | GND | pin 38 (GND)
 | SDA |  pin 6 |
 | SCL | pin 7 |
 | VCC | pin 36 (3v3) |
 
-The BME680 module is there because I intend to add barometric pressure auto-compensated to sea-level by the GNSS elevation.
+## NOTES:
+* Raspberry Pi Pico 2 https://www.raspberrypi.com/products/raspberry-pi-pico-2/
+* RYS352A +3.3V GNSS antenna module.  https://reyax.com/product/GPS-GNSS/RYS352A
+* Hosyond 1.3 Inch IIC I2C OLED Display Module 128x64 Pixel SH1106 Screen Module. https://www.amazon.com/dp/B0C3L7N917?th=1 - https://www.lcdwiki.com/1.3inch_IIC_OLED_Module_SKU:MC130GX
+* The BME680 module is there because I intend to add barometric pressure auto-compensated to sea-level by the GNSS elevation.
+
+
+
+
+
